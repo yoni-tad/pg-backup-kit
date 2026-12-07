@@ -1,6 +1,6 @@
 {
   "name": "pg-backup-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A reusable PostgreSQL backup, restore, verification, retention, and storage toolkit.",
   "main": "dist/index.js",
   "bin": {
@@ -20,7 +20,7 @@
     "test:integration": "RUN_INTEGRATION_TESTS=true vitest run tests/integration",
     "test:all": "npm test && npm run test:integration"
   },
- "keywords": [
+  "keywords": [
     "postgresql",
     "postgres",
     "backup",
